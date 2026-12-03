@@ -305,3 +305,36 @@ footer p {
     margin: 25px auto;
     border-radius: 6px;
 }
+
+/* Physical Robotic Arm */
+
+.robot-image {
+    display: block;
+    width: 100%;
+    max-width: 500px;
+    height: auto;
+    margin: 20px auto;
+    border-radius: 8px;
+}
+
+/* System Architecture Diagram */
+
+.architecture-image {
+    display: block;
+    width: 100%;
+    max-width: 850px;
+    height: auto;
+    margin: 25px auto;
+    border-radius: 6px;
+}
+
+/* Experimental Results Plot */
+
+.results-plot {
+    display: block;
+    width: 100%;
+    max-width: 1000px;
+    height: auto;
+    margin: 25px auto;
+    border-radius: 6px;
+}
