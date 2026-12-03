@@ -1,0 +1,269 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Cobot Teleoperation | COMP 499</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <div class="nav-title">COMP 499</div>
+
+        <div class="nav-links">
+            <a href="#about">About</a>
+            <a href="#poster">Poster</a>
+            <a href="#demo">Demonstration</a>
+            <a href="#technology">Technology</a>
+            <a href="#architecture">Architecture</a>
+            <a href="#results">Results</a>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header>
+        <p class="subtitle">
+            CSU Channel Islands | COMP 499 | Fall 2026
+        </p>
+
+        <h1>
+            Joystick-Based Teleoperation of Collaborative Robots
+            Using Joint- and Cartesian-Space Control
+        </h1>
+
+        <p class="authors">
+            Burenjargal Jargalsaikhan &bull; Narciso Garcia
+        </p>
+
+        <p>Faculty Advisor: Dr. Vedang Chauhan</p>
+    </header>
+
+    <main>
+
+        <!-- About the Project -->
+        <section id="about">
+            <h2>About the Project</h2>
+
+            <div class="two-column">
+                <div>
+                    <p>
+                        Robotic teleoperation allows users to control
+                        robotic systems remotely through external
+                        input devices.
+                    </p>
+
+                    <p>
+                        This project focuses on developing a
+                        hardware-in-the-loop digital twin system
+                        using Python, Universal Robots Simulator
+                        (URSim), and a Thrustmaster joystick.
+                    </p>
+
+                    <p>
+                        The objective is to provide an intuitive
+                        method for controlling a collaborative
+                        robotic arm through joint-space and
+                        Cartesian-space movement while supporting
+                        physical object manipulation.
+                    </p>
+                </div>
+
+                <img src="assets/robot.jpg"
+                     alt="Physical collaborative robotic arm">
+            </div>
+
+            <h3>Research Objectives</h3>
+
+            <ul>
+                <li>Develop a Python-based teleoperation system.</li>
+                <li>Integrate a Thrustmaster joystick.</li>
+                <li>Establish communication with URSim.</li>
+                <li>Implement joint and Cartesian control.</li>
+                <li>Integrate gripper functionality.</li>
+                <li>Validate the system through pick-and-place testing.</li>
+            </ul>
+        </section>
+
+        <!-- Project Poster -->
+        <section id="poster">
+            <h2>Project Poster</h2>
+
+            <a href="assets/poster.png" target="_blank"
+               rel="noopener">
+                <img class="poster-image"
+                     src="assets/poster.png"
+                     alt="Final capstone research poster">
+            </a>
+
+            <p class="caption">
+                Click the poster to view the full-resolution version.
+            </p>
+        </section>
+
+        <!-- Demonstration Video -->
+        <section id="demo">
+            <h2>Project Demonstration</h2>
+
+            <p>
+                The following demonstration showcases the
+                joystick-based teleoperation system in action.
+            </p>
+
+            <video controls preload="metadata">
+                <source src="assets/demo.mp4" type="video/mp4">
+                Your browser does not support video playback.
+            </video>
+        </section>
+
+        <!-- Technology -->
+        <section id="technology">
+            <h2>Technology</h2>
+
+            <div class="technology-grid">
+
+                <div class="tech-card">
+                    <h3>Python</h3>
+                    <p>
+                        Processes joystick inputs and generates
+                        robot movement commands.
+                    </p>
+                </div>
+
+                <div class="tech-card">
+                    <h3>URSim</h3>
+                    <p>
+                        Provides a simulated environment for
+                        testing and evaluating robot movements.
+                    </p>
+                </div>
+
+                <div class="tech-card">
+                    <h3>Thrustmaster Joystick</h3>
+                    <p>
+                        Provides analog input for proportional
+                        speed control and robot manipulation.
+                    </p>
+                </div>
+
+                <div class="tech-card">
+                    <h3>Universal Robots</h3>
+                    <p>
+                        Provides the physical robotic platform
+                        for movement and pick-and-place testing.
+                    </p>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- System Architecture -->
+        <section id="architecture">
+            <h2>System Architecture</h2>
+
+            <p>
+                The system processes joystick inputs through a
+                Python application, applies movement mappings
+                and speed scaling, and communicates movement
+                commands to the robot controller.
+            </p>
+
+            <img src="assets/architecture.png"
+                 alt="Functional system architecture diagram">
+
+            <h3>Joystick Control Mapping</h3>
+
+            <img src="assets/joystick.jpg"
+                 alt="Thrustmaster joystick and control mappings">
+        </section>
+
+        <!-- Experimental Results -->
+        <section id="results">
+            <h2>Experimental Results</h2>
+
+            <p>
+                Pick-and-place testing was conducted to evaluate
+                the performance of joint and Cartesian control.
+                A total of 20 cycle time measurements were
+                collected across both control modes.
+            </p>
+
+            <img src="assets/results.png"
+                 alt="Joint and Cartesian cycle time comparison">
+
+            <div class="results-grid">
+
+                <div class="result-card">
+                    <h3>20</h3>
+                    <p>Cycle Time Trials</p>
+                </div>
+
+                <div class="result-card">
+                    <h3>75%</h3>
+                    <p>Package Handling Success Rate</p>
+                </div>
+
+                <div class="result-card">
+                    <h3>15/20</h3>
+                    <p>Successful Package Handling Trials</p>
+                </div>
+
+            </div>
+
+            <p>
+                Joint control demonstrated a lower average
+                completion time across the recorded trials.
+                Unsuccessful package handling operations were
+                associated with gripper collisions.
+            </p>
+        </section>
+
+        <!-- Conclusion -->
+        <section id="conclusion">
+            <h2>Conclusion</h2>
+
+            <p>
+                This project successfully developed a Python-based
+                teleoperation system supporting joint and Cartesian
+                movement, joystick mapping, and gripper operation.
+                Pick-and-place testing demonstrated the integration
+                of robotic arm movement and physical object
+                manipulation.
+            </p>
+
+            <p>
+                Future improvements may include automated task
+                execution, enhanced safety features, and additional
+                performance testing.
+            </p>
+        </section>
+
+        <!-- Acknowledgements -->
+        <section id="acknowledgements">
+            <h2>Acknowledgements</h2>
+
+            <p>
+                We would like to thank Dr. Vedang Chauhan for his
+                mentorship and technical guidance throughout this
+                capstone project. We also thank CSUCI's Computer
+                Science Department for providing the facilities,
+                equipment, and resources that made testing possible.
+            </p>
+        </section>
+
+    </main>
+
+    <!-- Footer -->
+    <footer>
+        <p>California State University Channel Islands</p>
+        <p>Computer Science | COMP 499 | Fall 2026</p>
+        <p>Burenjargal Jargalsaikhan &bull; Narciso Garcia</p>
+    </footer>
+
+</body>
+</html>
