@@ -288,3 +288,20 @@ footer p {
 #poster {
     text-align: center;
 }
+
+/* Joystick Control Mapping */
+
+.mapping-title {
+    text-align: center;
+    margin-top: 40px;
+    font-size: 24px;
+}
+
+.joystick-map {
+    display: block;
+    width: 100%;
+    max-width: 700px;
+    height: auto;
+    margin: 25px auto;
+    border-radius: 6px;
+}
